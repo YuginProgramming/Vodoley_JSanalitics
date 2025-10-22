@@ -205,7 +205,6 @@ dist
 .pnp.*
 
 # Bot-specific files
-*.csv
 *.log
 bot.log
 error.log

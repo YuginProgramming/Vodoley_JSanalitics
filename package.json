@@ -1,0 +1,36 @@
+{
+  "name": "vodolij-analitics-js",
+  "version": "1.0.0",
+  "description": "Water vending machine analytics system - Node.js version",
+  "main": "api_dv.js",
+  "scripts": {
+    "start": "node api_dv.js",
+    "bot": "node bot_main.js",
+    "dev": "nodemon api_dv.js",
+    "dev:bot": "nodemon bot_main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "water",
+    "analytics",
+    "vending-machine",
+    "iot",
+    "monitoring"
+  ],
+  "author": "Vodoliy Analytics Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.2.3",
+    "luxon": "^3.4.0",
+    "node-telegram-bot-api": "^0.64.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
